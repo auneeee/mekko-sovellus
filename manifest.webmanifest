@@ -1,15 +1,15 @@
 {
   "id": "./",
-  "name": "Häämekkoprojekti",
-  "short_name": "Häämekko",
-  "description": "Ruoka-, liikunta- ja mittausseuranta",
+  "name": "Mission Possible!",
+  "short_name": "Mission",
+  "description": "Ruoka-, liikunta- ja hyvinvointiseuranta",
   "lang": "fi",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#faf7f9",
-  "theme_color": "#7b5265",
+  "background_color": "#e5fbfb",
+  "theme_color": "#12aeb8",
   "icons": [
     {
       "src": "./icon-192.png",
