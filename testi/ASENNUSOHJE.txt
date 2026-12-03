@@ -1,0 +1,10 @@
+MISSION POSSIBLE! – TESTIPÄIVITYS
+
+1. Pura ZIP.
+2. Kopioi koko testi-kansio GitHub-repositoriosi juureen nimellä testi (eli index.html ja muut tiedostot tulevat /testi/-kansion sisään).
+3. GitHub Pages julkaisee testiversion osoitteessa https://auneeee.github.io/mekko-sovellus/testi/ kun muutokset on julkaistu.
+4. Avaa osoite Android-tabletin Chromessa ja testaa. Voit lisätä testiversion aloitusnäyttöön selaimen valikosta.
+
+TÄRKEÄÄ: Testiversiolla on erillinen localStorage-avain (mission-possible-test-v2), joten se ei muuta nykyisen sovelluksen kirjauksia. Älä korvaa juurikansion tiedostoja tällä testipaketilla.
+
+Testiversiossa: uusi värimaailma ja hyväksytty ninjakissalogo, neljä sovittua kissatarraa ilman ympyrätaustoja, päiväkohtainen aamupalakuittaus, päivänäkymä, viikkonäkymä, lisäruoka- ja juomakirjaukset, mittaukset, omat ruoat sekä varmuuskopiointi.
